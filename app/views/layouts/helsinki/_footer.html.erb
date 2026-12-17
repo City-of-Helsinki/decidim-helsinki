@@ -53,6 +53,10 @@ visible_processes = Decidim::ParticipatoryProcess.published.where("start_date <=
                   <% end %>
                 </li>
               <% end %>
+
+              <li>
+                <%= link_to t("layouts.footer.privacy_policy"), translated_attribute(Rails.application.config.privacy_link), target: "_blank" %>
+              </li>
             </ul>
           <% end %>
         </div>

@@ -39,6 +39,12 @@ module DecidimHelsinki
       en: "OmaStadi"
     }
 
+    config.privacy_link = {
+      fi: "https://www.hel.fi/static/liitteet-2019/Kaupunginkanslia/Rekisteriselosteet/Keha/OmaStadi-palvelu-tietosuojaseloste.pdf",
+      sv: "https://www.hel.fi/static/liitteet-2019/Kaupunginkanslia/Rekisteriselosteet/Keha/VarStad-Dataskyddsbeskrivning.pdf",
+      en: "https://www.hel.fi/static/liitteet-2019/Kaupunginkanslia/Rekisteriselosteet/Keha/OmaStadi-Service-Privacy-Policy.pdf"
+    }
+
     # Settings in config/environments/* take precedence over those specified here.
     # Application configuration should go into files in config/initializers
     # -- all .rb files in that directory are automatically loaded.
