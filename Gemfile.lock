@@ -78,7 +78,7 @@ GIT
 
 GIT
   remote: https://github.com/mainio/decidim-module-budgeting_pipeline.git
-  revision: 288a56e7952bf0a20fa39afdd27a6d8cce31e899
+  revision: 6fd0a232bd063993eed91daeada1eb5fea91989a
   branch: release/0.27-stable
   specs:
     decidim-budgeting_pipeline (0.27.0)
