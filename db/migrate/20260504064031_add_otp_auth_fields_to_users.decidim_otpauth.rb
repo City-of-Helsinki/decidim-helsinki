@@ -1,7 +1,7 @@
 # frozen_string_literal: true
-# This migration comes from decidim_adminauth (originally 20260428191555)
+# This migration comes from decidim_otpauth (originally 20260428191555)
 
-class AddAdminAuthFieldsToUsers < ActiveRecord::Migration[6.1]
+class AddOtpAuthFieldsToUsers < ActiveRecord::Migration[6.1]
   def change
     change_table :decidim_users do |t|
       t.string :otp_auth_secret

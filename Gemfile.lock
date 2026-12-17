@@ -49,14 +49,6 @@ GIT
       decidim-tags (~> 0.27.0)
 
 GIT
-  remote: https://github.com/mainio/decidim-module-adminauth.git
-  revision: 2ea0a53ef5e591ce4410d2ceaeaff0d06de32005
-  specs:
-    decidim-adminauth (0.27.0)
-      decidim-core (~> 0.27.0)
-      rotp (~> 6.3)
-
-GIT
   remote: https://github.com/mainio/decidim-module-antivirus.git
   revision: 221f9a6375195ff15902ffe9262da8276aa5033b
   branch: release/0.27-stable
@@ -86,7 +78,7 @@ GIT
 
 GIT
   remote: https://github.com/mainio/decidim-module-budgeting_pipeline.git
-  revision: 5fd77c1de465825a82f2ca5f59bc0ed95f6cc66e
+  revision: 288a56e7952bf0a20fa39afdd27a6d8cce31e899
   branch: release/0.27-stable
   specs:
     decidim-budgeting_pipeline (0.27.0)
@@ -167,6 +159,14 @@ GIT
   specs:
     decidim-nav (0.27.0)
       decidim-core (~> 0.27.0)
+
+GIT
+  remote: https://github.com/mainio/decidim-module-otpauth.git
+  revision: 96b2b229fe855ecceff45632a9d4ba76dff29996
+  specs:
+    decidim-otpauth (0.27.0)
+      decidim-core (~> 0.27.0)
+      rotp (~> 6.3)
 
 GIT
   remote: https://github.com/mainio/decidim-module-plans.git
@@ -1028,7 +1028,7 @@ GEM
     roo (2.10.1)
       nokogiri (~> 1)
       rubyzip (>= 1.3.0, < 3.0.0)
-    rotp (6.3.0)
+    rotp (6.4.0)
     rspec (3.13.2)
       rspec-core (~> 3.13.0)
       rspec-expectations (~> 3.13.0)
@@ -1242,7 +1242,6 @@ DEPENDENCIES
   decidim (~> 0.27.9)
   decidim-access_requests!
   decidim-accountability_simple!
-  decidim-adminauth!
   decidim-antivirus!
   decidim-apiauth!
   decidim-apifiles!
@@ -1257,6 +1256,7 @@ DEPENDENCIES
   decidim-locations!
   decidim-mpassid!
   decidim-nav!
+  decidim-otpauth!
   decidim-plans!
   decidim-privacy!
   decidim-redirects!

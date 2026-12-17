@@ -14,7 +14,6 @@ gem "decidim-initiatives", DECIDIM_VERSION
 # External Decidim modules
 gem "decidim-access_requests", github: "mainio/decidim-module-access_requests", branch: "main"
 gem "decidim-accountability_simple", github: "mainio/decidim-module-accountability_simple", branch: "release/0.27-stable"
-gem "decidim-adminauth", github: "mainio/decidim-module-adminauth"
 gem "decidim-antivirus", github: "mainio/decidim-module-antivirus", branch: "release/0.27-stable"
 gem "decidim-apiauth", github: "mainio/decidim-module-apiauth", branch: "release/0.27-stable"
 gem "decidim-apifiles", github: "mainio/decidim-module-apifiles", branch: "release/0.27-stable"
@@ -29,6 +28,7 @@ gem "decidim-insights", github: "mainio/decidim-module-insights", branch: "relea
 gem "decidim-locations", github: "mainio/decidim-module-locations", branch: "release/0.27-helsinki-stable"
 gem "decidim-mpassid", github: "mainio/decidim-module-mpassid", branch: "release/0.27-stable"
 gem "decidim-nav", github: "mainio/decidim-module-nav", branch: "release/0.27-stable"
+gem "decidim-otpauth", github: "mainio/decidim-module-otpauth"
 gem "decidim-plans", github: "mainio/decidim-module-plans", branch: "release/0.27-stable"
 gem "decidim-privacy", github: "mainio/decidim-module-privacy", branch: "release/0.27-stable"
 gem "decidim-redirects", github: "mainio/decidim-module-redirects", branch: "release/0.27-stable"
